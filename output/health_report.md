@@ -1,85 +1,89 @@
 # IP Blacklist Aggregator - Health Report
 
-**Date:** 2026-12-18T18:54:59.130369+00:00
-**Duration:** 49.49s
+**Date:** 2026-12-18T22:47:49.979478+00:00
+**Duration:** 14.89s
 **Successful:** 19/19
-**Fresh Fetches:** 19
-**Sources Using Cache:** 0
+**Fresh Fetches:** 18
+**Sources Using Cache:** 1
 
 ## Cache Usage
 
-No source used cached data in this run.
+Cache reuse is separated from a fresh successful fetch. Duration includes requests, retries, and waits.
+
+| Source | Reason | Cache Observed At (UTC) | Cache Age at Run Start | Fetch Duration |
+|--------|--------|-------------------------|------------------------|----------------|
+| AbuseIPDB | Scheduled cache reuse: 4h refresh interval; next fetch due 2026-12-18T22:54:59.864709+00:00 | 2026-12-18T18:54:59.864709+00:00 | 3h 52m 50s | 0.06s |
 
 ## Deduplication & Source Overlap
 
 | Metric | Value |
 |--------|-------|
-| Unique to single source | 53,308 |
-| Found in multiple sources | 48,582 |
+| Unique to single source | 51,761 |
+| Found in multiple sources | 48,172 |
 | Max source overlap | 9 |
-| Avg sources per IP | 1.92 |
+| Avg sources per IP | 1.94 |
 
 ### Per-Source Contribution
 
 | Source | Unique | Shared | Unique % |
 |--------|--------|--------|----------|
-| RTBH (Turkiye) | 22,802 | 23,265 | 49.5% |
-| Stamparm IPsum | 11,476 | 32,002 | 26.4% |
-| SGB (Turkiye) | 9,602 | 398 | 96.0% |
-| CINS Army | 4,281 | 10,719 | 28.5% |
+| RTBH (Turkiye) | 20,804 | 25,085 | 45.3% |
+| Stamparm IPsum | 11,820 | 31,658 | 27.2% |
+| SGB (Turkiye) | 9,606 | 394 | 96.1% |
+| CINS Army | 4,533 | 10,467 | 30.2% |
 | Spamhaus DROP | 1,762 | 0 | 100.0% |
-| AbuseIPDB | 1,568 | 8,432 | 15.7% |
-| GreenSnow | 485 | 2,381 | 16.9% |
+| AbuseIPDB | 1,610 | 8,390 | 16.1% |
 | Tor Exit Nodes | 452 | 897 | 33.5% |
-| AlienVault OTX | 340 | 116 | 74.6% |
-| BinaryDefense | 248 | 1,643 | 13.1% |
-| Blocklist.de (all) | 187 | 25,573 | 0.7% |
+| GreenSnow | 356 | 2,382 | 13.0% |
+| AlienVault OTX | 339 | 116 | 74.5% |
+| BinaryDefense | 249 | 1,642 | 13.2% |
+| Blocklist.de (all) | 117 | 25,337 | 0.5% |
 | Spamhaus DROPv6 | 91 | 0 | 100.0% |
-| Blocklist.de (strongips) | 9 | 259 | 3.4% |
-| Emerging Threats | 5 | 1,785 | 0.3% |
-| Blocklist.de (ssh) | 0 | 4,759 | 0.0% |
-| Blocklist.de (mail) | 0 | 13,960 | 0.0% |
-| Blocklist.de (apache) | 0 | 9,837 | 0.0% |
-| Blocklist.de (bots) | 0 | 4,481 | 0.0% |
-| Blocklist.de (bruteforcelogin) | 0 | 1,524 | 0.0% |
+| Blocklist.de (strongips) | 13 | 255 | 4.9% |
+| Blocklist.de (mail) | 5 | 13,855 | 0.0% |
+| Blocklist.de (ssh) | 3 | 4,895 | 0.1% |
+| Blocklist.de (bruteforcelogin) | 1 | 1,271 | 0.1% |
+| Blocklist.de (apache) | 0 | 9,577 | 0.0% |
+| Blocklist.de (bots) | 0 | 4,405 | 0.0% |
+| Emerging Threats | 0 | 1,821 | 0.0% |
 
 ### Top Source Pair Overlaps
 
 | Pair | Shared IPs |
 |------|-----------|
-| Stamparm IPsum & RTBH (Turkiye) | 18,845 |
-| Blocklist.de (all) & Blocklist.de (mail) | 13,960 |
-| Blocklist.de (all) & RTBH (Turkiye) | 10,825 |
-| Blocklist.de (all) & Stamparm IPsum | 10,681 |
-| CINS Army & Stamparm IPsum | 10,244 |
-| Blocklist.de (all) & Blocklist.de (apache) | 9,837 |
+| Stamparm IPsum & RTBH (Turkiye) | 19,552 |
+| Blocklist.de (all) & Blocklist.de (mail) | 13,848 |
+| Blocklist.de (all) & RTBH (Turkiye) | 12,690 |
+| Blocklist.de (all) & Stamparm IPsum | 10,504 |
+| CINS Army & Stamparm IPsum | 9,967 |
+| Blocklist.de (all) & Blocklist.de (apache) | 9,577 |
 | Blocklist.de (mail) & Blocklist.de (apache) | 7,711 |
 | Stamparm IPsum & AbuseIPDB | 7,520 |
-| RTBH (Turkiye) & AbuseIPDB | 5,413 |
-| Blocklist.de (all) & Blocklist.de (ssh) | 4,759 |
+| RTBH (Turkiye) & AbuseIPDB | 5,451 |
+| Blocklist.de (mail) & RTBH (Turkiye) | 5,152 |
 
 ## All Sources
 
 | Source | IPs | Status | Fetch Duration | Details |
 |--------|-----|--------|----------------|---------|
-| RTBH (Turkiye) | 46,067 | OK | 1.80s | Fresh fetch |
-| Stamparm IPsum | 43,478 | OK | 1.22s | Fresh fetch |
-| Blocklist.de (all) | 25,760 | OK | 1.17s | Fresh fetch |
-| CINS Army | 15,000 | OK | 0.73s | Fresh fetch |
-| Blocklist.de (mail) | 13,960 | OK | 1.17s | Fresh fetch |
-| AbuseIPDB | 10,000 | OK | 1.09s | Fresh fetch |
-| SGB (Turkiye) | 10,000 | OK | 7.37s | Fresh fetch |
-| Blocklist.de (apache) | 9,837 | OK | 0.59s | Fresh fetch |
-| Blocklist.de (ssh) | 4,759 | OK | 0.23s | Fresh fetch |
-| Blocklist.de (bots) | 4,481 | OK | 0.74s | Fresh fetch |
-| GreenSnow | 2,866 | OK | 0.94s | Fresh fetch |
-| BinaryDefense | 1,891 | OK | 0.79s | Fresh fetch |
-| Emerging Threats | 1,790 | OK | 0.47s | Fresh fetch |
+| RTBH (Turkiye) | 45,889 | OK | 1.67s | Fresh fetch |
+| Stamparm IPsum | 43,478 | OK | 1.14s | Fresh fetch |
+| Blocklist.de (all) | 25,454 | OK | 1.12s | Fresh fetch |
+| CINS Army | 15,000 | OK | 0.78s | Fresh fetch |
+| Blocklist.de (mail) | 13,860 | OK | 0.73s | Fresh fetch |
+| AbuseIPDB | 10,000 | CACHED | 0.06s | Scheduled cache reuse: 4h refresh interval; next fetch due 2026-12-18T22:54:59.864709+00:00 |
+| SGB (Turkiye) | 10,000 | OK | 5.36s | Fresh fetch |
+| Blocklist.de (apache) | 9,577 | OK | 0.79s | Fresh fetch |
+| Blocklist.de (ssh) | 4,898 | OK | 0.66s | Fresh fetch |
+| Blocklist.de (bots) | 4,405 | OK | 0.51s | Fresh fetch |
+| GreenSnow | 2,738 | OK | 0.83s | Fresh fetch |
+| BinaryDefense | 1,891 | OK | 0.70s | Fresh fetch |
+| Emerging Threats | 1,821 | OK | 0.42s | Fresh fetch |
 | Spamhaus DROP | 1,762 | OK | 0.11s | Fresh fetch |
-| Blocklist.de (bruteforcelogin) | 1,524 | OK | 0.53s | Fresh fetch |
-| Tor Exit Nodes | 1,349 | OK | 0.67s | Fresh fetch |
-| AlienVault OTX | 456 | OK | 47.53s | Fresh fetch |
-| Blocklist.de (strongips) | 268 | OK | 0.22s | Fresh fetch |
-| Spamhaus DROPv6 | 91 | OK | 0.10s | Fresh fetch |
+| Tor Exit Nodes | 1,349 | OK | 0.60s | Fresh fetch |
+| Blocklist.de (bruteforcelogin) | 1,272 | OK | 0.47s | Fresh fetch |
+| AlienVault OTX | 455 | OK | 12.86s | Fresh fetch |
+| Blocklist.de (strongips) | 268 | OK | 0.16s | Fresh fetch |
+| Spamhaus DROPv6 | 91 | OK | 0.11s | Fresh fetch |
 
 ## All sources healthy.
